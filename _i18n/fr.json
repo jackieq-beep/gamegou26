@@ -538,5 +538,10 @@
  "Decline": "Refuser",
  "Accept": "Accepter",
  "Brand Partnerships: <span>partners@mobilesoccer.net</span>": "Partenariats de marque: <span>partners@mobilesoccer.net</span>",
- "Brand Partnerships:": "Partenariats de marque:"
+ "Brand Partnerships:": "Partenariats de marque:",
+ "New event and match algorithm update": "Nouvel événement et nouvel algorithme de match",
+ "A new match algorithm makes games fairer and lets your team perform at its best.": "Un nouvel algorithme de match rend les rencontres plus équitables et permet à votre équipe de donner le meilleur d’elle-même.",
+ "Take on the Clean Sheet Challenge to earn rewards.": "Relevez le défi Clean Sheet pour gagner des récompenses.",
+ "League levels now go up to 51.": "Les niveaux de ligue vont désormais jusqu’à 51.",
+ "Improved display performance.": "Performances d’affichage améliorées."
 }
