@@ -500,7 +500,7 @@
 <h4>Contact</h4>
 <ul role="list">
 <li><span>Demandes générales</span></li>
-<li><span>jqiang@mobilesoccer.net</span></li>
+<li><span>partners@mobilesoccer.net</span></li>
 <li><a href="https://www.facebook.com/gamegou/" rel="noopener noreferrer" target="_blank">Facebook</a></li>
 </ul>
 </div>
@@ -571,10 +571,11 @@
   </script>
 <div aria-label="Avis sur les cookies" class="cookie-banner" id="cookie-banner">
 <div class="cookie-banner-inner">
-<p class="cookie-banner-copy">Ce site utilise des cookies pour améliorer votre expérience. Pour en savoir plus, consultez notre <a href="../../../privacy-policy/">Politique de confidentialité</a>. En poursuivant votre navigation, vous acceptez cette utilisation.</p>
+<p class="cookie-banner-copy">Ce site web utilise des cookies pour améliorer votre expérience. En savoir plus dans notre <a href="../../../privacy-policy/">Politique de confidentialité</a>. Acceptez pour autoriser les statistiques ou refusez pour continuer sans elles.</p>
 <div class="cookie-banner-actions">
 <a class="cookie-banner-more" href="../../../privacy-policy/">En savoir plus</a>
-<button class="cookie-banner-ok" id="cookie-banner-ok" type="button">OK</button>
+<button class="cookie-banner-decline" id="cookie-banner-decline" type="button">Refuser</button>
+<button class="cookie-banner-ok" id="cookie-banner-ok" type="button">Accepter</button>
 </div>
 </div>
 </div>
@@ -582,20 +583,22 @@
 (function () {
   const banner = document.getElementById('cookie-banner');
   const button = document.getElementById('cookie-banner-ok');
+  const decline = document.getElementById('cookie-banner-decline');
   if (!banner || !button) return;
   const KEY = 'gamegou_cookie_consent_v1';
-  function hideBanner() {
+  function hideBanner(choice) {
     banner.classList.remove('is-visible');
     document.body.classList.remove('cookie-banner-visible');
-    try { localStorage.setItem(KEY, 'accepted'); } catch (e) {}
+    try { localStorage.setItem(KEY, choice); } catch (e) {}
   }
-  let accepted = false;
-  try { accepted = localStorage.getItem(KEY) === 'accepted'; } catch (e) {}
-  if (!accepted) {
+  let answered = false;
+  try { answered = ['accepted', 'declined'].indexOf(localStorage.getItem(KEY)) > -1; } catch (e) {}
+  if (!answered) {
     banner.classList.add('is-visible');
     document.body.classList.add('cookie-banner-visible');
   }
-  button.addEventListener('click', hideBanner);
+  button.addEventListener('click', function () { hideBanner('accepted'); });
+  if (decline) decline.addEventListener('click', function () { hideBanner('declined'); });
 })();
 </script>
 <script defer="" src="../../../assets/js/analytics.js"></script>

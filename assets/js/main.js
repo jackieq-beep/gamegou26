@@ -929,7 +929,7 @@ function initContactForm() {
     const subjectSelect = document.getElementById('contact-subject');
     const topicLabel = subjectSelect?.selectedOptions?.[0]?.textContent || 'General Inquiry';
     const recipient = ['partnership', 'advertising', 'press'].includes(topic)
-      ? 'jqiang@mobilesoccer.net'
+      ? 'partners@mobilesoccer.net'
       : 'adsmanager@gamegou.com';
     const subject = `Gamegou Website Inquiry: ${topicLabel}`;
     const body = [

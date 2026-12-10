@@ -509,7 +509,7 @@
 <h4>Contacto</h4>
 <ul role="list">
 <li><span>Consultas generales</span></li>
-<li><span>jqiang@mobilesoccer.net</span></li>
+<li><span>partners@mobilesoccer.net</span></li>
 <li><a href="https://www.facebook.com/gamegou/" rel="noopener noreferrer" target="_blank">Facebook</a></li>
 </ul>
 </div>
@@ -580,9 +580,10 @@
   </script>
 <div aria-label="Aviso de cookies" class="cookie-banner" id="cookie-banner">
 <div class="cookie-banner-inner">
-<p class="cookie-banner-copy">Este sitio web usa cookies para mejorar tu experiencia. Más información en nuestra <a href="../../../privacy-policy/">Política de privacidad</a>. Si sigues navegando, aceptas este uso.</p>
+<p class="cookie-banner-copy">Este sitio web usa cookies para mejorar tu experiencia. Más información en nuestra <a href="../../../privacy-policy/">Política de privacidad</a>. Acepta para permitir la analítica o rechaza para seguir navegando sin ella.</p>
 <div class="cookie-banner-actions">
 <a class="cookie-banner-more" href="../../../privacy-policy/">Más información</a>
+<button class="cookie-banner-decline" id="cookie-banner-decline" type="button">Rechazar</button>
 <button class="cookie-banner-ok" id="cookie-banner-ok" type="button">Aceptar</button>
 </div>
 </div>
@@ -591,20 +592,22 @@
 (function () {
   const banner = document.getElementById('cookie-banner');
   const button = document.getElementById('cookie-banner-ok');
+  const decline = document.getElementById('cookie-banner-decline');
   if (!banner || !button) return;
   const KEY = 'gamegou_cookie_consent_v1';
-  function hideBanner() {
+  function hideBanner(choice) {
     banner.classList.remove('is-visible');
     document.body.classList.remove('cookie-banner-visible');
-    try { localStorage.setItem(KEY, 'accepted'); } catch (e) {}
+    try { localStorage.setItem(KEY, choice); } catch (e) {}
   }
-  let accepted = false;
-  try { accepted = localStorage.getItem(KEY) === 'accepted'; } catch (e) {}
-  if (!accepted) {
+  let answered = false;
+  try { answered = ['accepted', 'declined'].indexOf(localStorage.getItem(KEY)) > -1; } catch (e) {}
+  if (!answered) {
     banner.classList.add('is-visible');
     document.body.classList.add('cookie-banner-visible');
   }
-  button.addEventListener('click', hideBanner);
+  button.addEventListener('click', function () { hideBanner('accepted'); });
+  if (decline) decline.addEventListener('click', function () { hideBanner('declined'); });
 })();
 </script>
 <script defer="" src="../../../assets/js/analytics.js"></script>

@@ -32,7 +32,7 @@ PAGES = ["index.html", "games/index.html"] + [f"games/{g}/index.html" for g in G
 NAMES = ["Top Football Manager", "Perfect Kick 2", "Perfect Kick", "Super Goal", "Soccer Legend", "Soccer League", "Soccer Strike"]
 # Strings that stay as they are in every language
 KEEP = set(NAMES) | {"Gamegou", "Gamegou Limited", "Google Play", "App Store", "Android", "iOS", "Facebook", "f",
-                     "300M+", "adsmanager@gamegou.com", "jqiang@mobilesoccer.net", "topfm@gamegou.com", "×", "/", "←", "→", "·"}
+                     "300M+", "adsmanager@gamegou.com", "partners@mobilesoccer.net", "topfm@gamegou.com", "×", "/", "←", "→", "·"}
 TEXT_ATTRS = ["alt", "aria-label", "title", "placeholder"]
 META_KEYS = {"description", "og:title", "og:description", "twitter:title", "twitter:description", "og:image:alt", "twitter:image:alt"}
 LD_TEXT_KEYS = {"name", "text", "description", "releaseNotes", "headline", "alternateName"}
