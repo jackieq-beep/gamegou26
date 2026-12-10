@@ -580,10 +580,11 @@
   </script>
 <div aria-label="إشعار ملفات تعريف الارتباط" class="cookie-banner" id="cookie-banner">
 <div class="cookie-banner-inner">
-<p class="cookie-banner-copy">يستخدم هذا الموقع ملفات تعريف الارتباط لتحسين تجربتك. اقرأ المزيد في <a href="../../../privacy-policy/">سياسة الخصوصية</a>. باستمرارك في تصفح الموقع، فإنك توافق على هذا الاستخدام.</p>
+<p class="cookie-banner-copy">يستخدم هذا الموقع ملفات تعريف الارتباط لتحسين تجربتك. اقرأ المزيد في <a href="../../../privacy-policy/">سياسة الخصوصية</a>. اقبل للسماح بالتحليلات أو ارفض لمتابعة التصفح من دونها.</p>
 <div class="cookie-banner-actions">
 <a class="cookie-banner-more" href="../../../privacy-policy/">مزيد من المعلومات</a>
-<button class="cookie-banner-ok" id="cookie-banner-ok" type="button">موافق</button>
+<button class="cookie-banner-decline" id="cookie-banner-decline" type="button">رفض</button>
+<button class="cookie-banner-ok" id="cookie-banner-ok" type="button">قبول</button>
 </div>
 </div>
 </div>
@@ -591,20 +592,22 @@
 (function () {
   const banner = document.getElementById('cookie-banner');
   const button = document.getElementById('cookie-banner-ok');
+  const decline = document.getElementById('cookie-banner-decline');
   if (!banner || !button) return;
   const KEY = 'gamegou_cookie_consent_v1';
-  function hideBanner() {
+  function hideBanner(choice) {
     banner.classList.remove('is-visible');
     document.body.classList.remove('cookie-banner-visible');
-    try { localStorage.setItem(KEY, 'accepted'); } catch (e) {}
+    try { localStorage.setItem(KEY, choice); } catch (e) {}
   }
-  let accepted = false;
-  try { accepted = localStorage.getItem(KEY) === 'accepted'; } catch (e) {}
-  if (!accepted) {
+  let answered = false;
+  try { answered = ['accepted', 'declined'].indexOf(localStorage.getItem(KEY)) > -1; } catch (e) {}
+  if (!answered) {
     banner.classList.add('is-visible');
     document.body.classList.add('cookie-banner-visible');
   }
-  button.addEventListener('click', hideBanner);
+  button.addEventListener('click', function () { hideBanner('accepted'); });
+  if (decline) decline.addEventListener('click', function () { hideBanner('declined'); });
 })();
 </script>
 <script defer="" src="../../../assets/js/analytics.js"></script>

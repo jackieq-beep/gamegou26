@@ -3,7 +3,7 @@
  * To switch on: paste your Google Analytics measurement ID below, e.g. 'G-AB12CD34EF'.
  * While it is empty, this file does nothing.
  *
- * Analytics only starts after a visitor taps OK on the cookie notice. Pages that
+ * Analytics only starts after a visitor taps Accept on the cookie notice; Decline keeps it off. Pages that
  * don't have the notice get the same one added automatically.
  * Store button taps are sent as a "store_click" event (store: google_play or app_store).
  */
@@ -41,23 +41,30 @@
     box.setAttribute('aria-label', 'Cookie notice');
     box.innerHTML =
       '<div class="cookie-banner-inner">' +
-      '<p class="cookie-banner-copy">This website uses cookies to improve your experience. Read more in our <a href="' + policy + '">Privacy Policy</a>. By continuing to browse this site, you agree to this use.</p>' +
+      '<p class="cookie-banner-copy">This website uses cookies to improve your experience. Read more in our <a href="' + policy + '">Privacy Policy</a>. Accept to allow analytics, or decline to keep browsing without them.</p>' +
       '<div class="cookie-banner-actions">' +
       '<a class="cookie-banner-more" href="' + policy + '">More Information</a>' +
-      '<button class="cookie-banner-ok" id="cookie-banner-ok" type="button">OK</button>' +
+      '<button class="cookie-banner-decline" id="cookie-banner-decline" type="button">Decline</button>' +
+      '<button class="cookie-banner-ok" id="cookie-banner-ok" type="button">Accept</button>' +
       '</div></div>';
     document.body.appendChild(box);
     document.body.classList.add('cookie-banner-visible');
-    box.querySelector('#cookie-banner-ok').addEventListener('click', function () {
+    function answer(choice) {
       box.classList.remove('is-visible');
       document.body.classList.remove('cookie-banner-visible');
-      try { localStorage.setItem(KEY, 'accepted'); } catch (e) {}
-    });
+      try { localStorage.setItem(KEY, choice); } catch (e) {}
+    }
+    box.querySelector('#cookie-banner-ok').addEventListener('click', function () { answer('accepted'); });
+    box.querySelector('#cookie-banner-decline').addEventListener('click', function () { answer('declined'); });
+  }
+
+  function declined() {
+    try { return localStorage.getItem(KEY) === 'declined'; } catch (e) { return false; }
   }
 
   function start() {
     if (accepted()) { load(); }
-    else {
+    else if (!declined()) {
       addNotice();
       document.addEventListener('click', function (e) {
         if (e.target && e.target.id === 'cookie-banner-ok') load();

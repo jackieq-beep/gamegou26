@@ -2934,6 +2934,24 @@ body.cookie-banner-visible {
   background: var(--amber-light);
 }
 
+.cookie-banner-decline {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-hover, rgba(255,255,255,0.35));
+  padding: calc(0.9rem - 1px) 1.2rem;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cookie-banner-decline:hover {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
 @media (max-width: 900px) {
   body.cookie-banner-visible {
     padding-bottom: 170px;
@@ -2969,7 +2987,8 @@ body.cookie-banner-visible {
     gap: 0.75rem;
   }
 
-  .cookie-banner-ok {
+  .cookie-banner-ok,
+  .cookie-banner-decline {
     width: 100%;
   }
 }
@@ -3097,6 +3116,7 @@ p.hero-title { margin-top: 0; }
 .partner-card h3 { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.1; text-transform: uppercase; margin: 0 0 0.75rem; color: var(--text-primary); }
 .partner-card p { margin: 0; color: var(--text-secondary); line-height: 1.6; font-size: 0.95rem; }
 .partner-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.partner-note { margin-top: 1.5rem; max-width: 700px; color: var(--text-secondary); line-height: 1.6; font-size: 0.95rem; }
 .partner-email { margin-top: 1rem; color: var(--text-muted); font-size: 0.9rem; }
 .partner-email span { color: var(--text-primary); user-select: all; overflow-wrap: anywhere; }
 @media (max-width: 900px) { .partner-grid { grid-template-columns: minmax(0, 1fr); } }
