@@ -3347,6 +3347,60 @@ p.hero-title { margin-top: 0; }
   .store-badge { flex: 1 1 150px; padding-inline-end: 0.9rem; }
 }
 
+/* Official store (Top Football Manager): "+5%" hero button, "Official Store" badge, "Great Deals" menu button */
+.store-badge-webshop-hero {
+  gap: 0.65rem;
+  padding: 0.5rem 1.4rem 0.5rem 1.15rem;
+  background: linear-gradient(135deg, var(--amber-light) 0%, var(--amber) 100%);
+  color: #080D0F;
+}
+.store-badge-webshop-hero:hover { background: linear-gradient(135deg, #ff9d24 0%, var(--amber-light) 100%); color: #080D0F; }
+.store-badge-icon-lg { width: 34px; height: 34px; }
+.store-badge-bonus {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.store-badge-webshop-card {
+  justify-content: space-between;
+  padding: 0.5rem 1.15rem 0.5rem 1rem;
+  background: linear-gradient(135deg, #007d8f 0%, var(--teal-dark) 100%);
+  color: #ffffff;
+}
+.store-badge-webshop-card:hover { background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal) 100%); color: #ffffff; }
+.store-badge-left { display: flex; align-items: center; gap: 0.75rem; min-width: 0; }
+.store-badge-webshop-card .store-badge-text { gap: 0.1rem; }
+.store-badge-webshop-card .store-badge-text small {
+  color: #ffb85c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.store-badge-webshop-card .store-badge-text strong {
+  font-family: var(--font-display);
+  font-size: clamp(1.02rem, 1.3vw, 1.24rem);
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+.store-badge-arrow { width: 18px; height: 18px; flex: none; color: rgba(255,255,255,0.75); }
+[dir="rtl"] .store-badge-arrow { transform: scaleX(-1); }
+.nav-links-deals { gap: clamp(0.85rem, 1.55vw, 1.65rem); align-items: center; }
+.nav-links-deals a { letter-spacing: 0.14em; }
+.nav-links-deals .nav-cta { padding: 9px 16px !important; white-space: nowrap; }
+@media (max-width: 768px) {
+  .game-hero-content .store-badge-webshop-hero { flex: 1 1 100%; justify-content: center; }
+  .game-hero-content .store-badge-icon-lg { width: 30px; height: 30px; }
+}
+
 /* Hero: two players beside the title on phones and tablets (desktop shows the game showcase there) */
 .hero-players { display: none; }
 .hero-stats { grid-template-columns: minmax(0, 1fr); width: min(100%, 300px); }
