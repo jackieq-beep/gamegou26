@@ -26,14 +26,15 @@ THUMB = {"top-football-manager": "top-football-manager-gamegou-card-mobile.webp"
          "perfect-kick": "perfect-kick-gamegou-card-mobile.webp", "perfect-kick-2": "perfect-kick-2-card-mobile.webp",
          "soccer-strike": "soccer-strike-gamegou-card-mobile.webp"}
 
-# Store release notes checked 2026-10-24; Top Football Manager updated 2026-12-10 from the Play Store listing. (store, ISO date, short date, version or None)
+# Store release notes checked 2026-10-24; Top Football Manager updated 2026-12-10 from the Play Store listing; Super Goal Christmas Squad event added 2026-12-18 from the Play Store event card (ends 4 Jan 2027). (store, ISO date, short date, version or None)
 UPDATES = {
     "soccer-legend": dict(headline="Halloween update: 50 new levels",
         notes=["New Harvest outfits for your star.", "Fixes and improvements."],
         releases=[("play", "2026-10-22", "22 Oct 2026", None)]),
-    "super-goal": dict(headline="New achievements to unlock",
-        notes=["Fixes and improvements on Android and iPhone."],
-        releases=[("play", "2026-10-22", "22 Oct 2026", None), ("apple", "2026-09-15", "15 Sep 2026", "1.7.3")]),
+    "super-goal": dict(headline="Christmas Squad Awaits!",
+        notes=["'Tis the season to score! Every goal lights up the path to the most exclusive gifts of this football Christmas.",
+               "Event ends 4 Jan 2027."],
+        releases=[("play", "2026-12-18", "18 Dec 2026", None)]),
     "soccer-strike": dict(headline="Monthly Card and Level Packs",
         notes=["Smoother, more stable matches."],
         releases=[("apple", "2026-08-31", "31 Aug 2026", "1.3.16"), ("play", "2026-08-21", "21 Aug 2026", None)]),
@@ -53,9 +54,9 @@ UPDATES = {
         notes=["Upgraded game engine."],
         releases=[("play", "2026-05-05", "5 May 2026", None)]),
 }
-FEATURED = "top-football-manager"
-FEATURE_ART = ("assets/images/games/top-football-manager/top-football-manager-gamegou-match-algorithm-update.webp",
-               "assets/images/games/top-football-manager/top-football-manager-gamegou-match-algorithm-update-mobile.webp")
+FEATURED = "super-goal"
+FEATURE_ART = ("assets/images/games/super-goal/super-goal-gamegou-christmas-squad-event.webp",
+               "assets/images/games/super-goal/super-goal-gamegou-christmas-squad-event-mobile.webp")
 ORDER = sorted(UPDATES, key=lambda g: max(r[1] for r in UPDATES[g]["releases"]), reverse=True)
 
 APPLE_D = "M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"
