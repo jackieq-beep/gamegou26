@@ -1,0 +1,44 @@
+# Gamegou
+
+> Gamegou makes free mobile football games for Android and iOS, with more than 300 million downloads: Top Football Manager, Super Goal, Soccer Legend, Soccer League, Perfect Kick, Perfect Kick 2 and Soccer Strike.
+
+## Main pages
+
+- [Home](https://welcome.gamegou.com/): Mobile Football & Soccer Games for Android & iOS | Gamegou
+- [All games](https://welcome.gamegou.com/games/): browse all 7 Gamegou football games
+- [What's new](https://welcome.gamegou.com/#updates): latest game updates and events, with dates
+- [Partners](https://welcome.gamegou.com/#partners): partnership contact
+
+The site is also available in Spanish (/es/), Portuguese (/pt/), French (/fr/), German (/de/), Arabic (/ar/), Turkish (/tr/), Simplified Chinese (/zh/) and Japanese (/ja/).
+
+## Games
+
+- [Top Football Manager](https://welcome.gamegou.com/games/top-football-manager/): run your own football club: scout and sign players, set tactics, watch live 3D matches and lead your nation. Free on Android and iOS.
+- [Super Goal](https://welcome.gamegou.com/games/super-goal/): draw a line and the ball follows it; soccer puzzles on beaches, rooftops and cruise ships. 50M+ downloads. Free.
+- [Soccer Legend](https://welcome.gamegou.com/games/soccer-legend/): football mixed with puzzle strategy; customise your star, unlock super skills and rise from street games to the world stage. Free on mobile.
+- [Soccer League](https://welcome.gamegou.com/games/soccer-league/): real-time multiplayer soccer; play for your club or country and join tournaments. Free on Android.
+- [Perfect Kick](https://welcome.gamegou.com/games/perfect-kick/): the one-finger penalty shootout game, a Google Play Best of 2015 pick. Free on Android and iOS.
+- [Perfect Kick 2](https://welcome.gamegou.com/games/perfect-kick-2/): quick 1v1 free kick duels in under three minutes, with power-ups, leagues and clubs. Free on Android and iOS.
+- [Soccer Strike](https://welcome.gamegou.com/games/soccer-strike/): live multiplayer soccer against real opponents; team up with your club and climb the world rankings. Free on Android and iOS.
+
+## Latest updates
+
+- Super Goal: Christmas Squad event (18 Dec 2026, ends 4 Jan 2027)
+- Top Football Manager: new event and match algorithm update, Clean Sheet Challenge, league levels up to 51 (10 Dec 2026)
+- Soccer Legend: Halloween update with 50 new levels (22 Oct 2026)
+- Soccer Strike: Monthly Card and Level Packs (Aug 2026)
+
+## Download
+
+- Google Play: https://play.google.com/store/apps/details?id=com.gamegou.football (Top Football Manager), https://play.google.com/store/apps/details?id=com.soccer.football.kick (Super Goal), https://play.google.com/store/apps/details?id=score.footballgame.kick.soccerlegend (Soccer Legend), https://play.google.com/store/apps/details?id=com.PerfectKick.Russia2018 (Soccer League), https://play.google.com/store/apps/details?id=com.gamegou.PerfectKick.google (Perfect Kick), https://play.google.com/store/apps/details?id=com.gamegou.perfectkick2 (Perfect Kick 2), https://play.google.com/store/apps/details?id=soccer.strike.football.footballgames (Soccer Strike)
+- App Store: https://apps.apple.com/app/top-football-manager-2026/id1068396437 (Top Football Manager), https://apps.apple.com/app/super-goal-fun-soccer-game/id1612182545 (Super Goal), https://apps.apple.com/app/perfect-kick/id539958397 (Perfect Kick), https://apps.apple.com/app/perfect-kick-2/id1475459866 (Perfect Kick 2), https://apps.apple.com/app/soccer-strike-multiplayer/id6471042651 (Soccer Strike)
+
+## Social
+
+- Facebook: https://www.facebook.com/gamegou/
+
+## Optional
+
+- [Sitemap](https://welcome.gamegou.com/sitemap.xml)
+- [Privacy policy](https://welcome.gamegou.com/privacy-policy/)
+- [Terms of service](https://welcome.gamegou.com/terms/)
